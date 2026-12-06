@@ -1,0 +1,210 @@
+{
+  "test_fixture": true,
+  "schema_version": 1,
+  "generated_at_jst": "2026-12-06T10:55:23+09:00",
+  "base_url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-pretty-test/",
+  "hash_definition": "SHA-256 over raw UTF-8 bytes including the final LF.",
+  "datasets": {
+    "100": {
+      "path": "articles-0100-pretty.json",
+      "count": 100,
+      "bytes": 162452,
+      "lines": 1309,
+      "sha256": "9565e811c659684f5486ea76afee094135669fb82bd7f112d42b2f1a157d1e5e",
+      "first_id": 100001,
+      "middle_id": 100050,
+      "last_id": 100100
+    },
+    "500": {
+      "path": "articles-0500-pretty.json",
+      "count": 500,
+      "bytes": 746763,
+      "lines": 6509,
+      "sha256": "e0039dfe489c3cdb38939b05586799335e02c151ebea38b14ccfa5626be1c0cb",
+      "first_id": 100001,
+      "middle_id": 100250,
+      "last_id": 100500
+    },
+    "1000": {
+      "path": "articles-1000-pretty.json",
+      "count": 1000,
+      "bytes": 1434682,
+      "lines": 13009,
+      "sha256": "718b6e8fee35794c112fd1c4f43bc2284a80648aca54aff495834691fc66577c",
+      "first_id": 100001,
+      "middle_id": 100500,
+      "last_id": 101000
+    },
+    "2000": {
+      "path": "articles-2000-pretty.json",
+      "count": 2000,
+      "bytes": 2874751,
+      "lines": 26009,
+      "sha256": "3a3653b0b7a6c5c8c50193968c0e4a1aee4f3a11eda95f5e85795ddb101783e5",
+      "first_id": 100001,
+      "middle_id": 101000,
+      "last_id": 102000
+    }
+  },
+  "cache": {
+    "before": "2026-12-06T10:42:52+09:00",
+    "after": "2026-12-06T10:55:23+09:00",
+    "fixed": {
+      "path": "cache-test-pretty.json",
+      "count": 5,
+      "bytes": 3135,
+      "lines": 75,
+      "sha256": "38403a575cd5b79fef3053a33b38e3c0d0c8b5ab43e512e2678ba473dd3ba49b",
+      "first_id": 100001,
+      "middle_id": 100003,
+      "last_id": 100005
+    },
+    "immutable_v1": {
+      "path": "cache-test-pretty-v1.json",
+      "count": 5,
+      "bytes": 3135,
+      "lines": 75,
+      "sha256": "66faf5150b7637334ec72020cd6d828854622318a23581ad73e07fa76b36ac20",
+      "first_id": 100001,
+      "middle_id": 100003,
+      "last_id": 100005
+    },
+    "immutable_v2": {
+      "path": "cache-test-pretty-v2.json",
+      "count": 5,
+      "bytes": 3135,
+      "lines": 75,
+      "sha256": "38403a575cd5b79fef3053a33b38e3c0d0c8b5ab43e512e2678ba473dd3ba49b",
+      "first_id": 100001,
+      "middle_id": 100003,
+      "last_id": 100005
+    },
+    "expected_marker": "CACHE-NEW-20261206"
+  },
+  "partition": {
+    "dataset": "articles-0100-pretty.json",
+    "count": 100,
+    "limits": {
+      "max_articles": 25,
+      "target_max_bytes": 24576
+    },
+    "parts": [
+      {
+        "path": "articles-0100-part-01.json",
+        "count": 7,
+        "bytes": 13082,
+        "lines": 101,
+        "sha256": "4d206bf308fe9111a772f1e8f4fce63b9bb76bc09709c25e94b624b3a4dd464d",
+        "first_id": 100001,
+        "middle_id": 100004,
+        "last_id": 100007
+      },
+      {
+        "path": "articles-0100-part-02.json",
+        "count": 9,
+        "bytes": 24429,
+        "lines": 127,
+        "sha256": "863a3e20d9c3f170408f59b9bda4f93b62e54ae3a5b9c87a4e13667e9c3eb0d5",
+        "first_id": 100008,
+        "middle_id": 100012,
+        "last_id": 100016
+      },
+      {
+        "path": "articles-0100-part-03.json",
+        "count": 21,
+        "bytes": 24209,
+        "lines": 283,
+        "sha256": "7d5be34478a48e0cf4d20b9746bb0e01877d6fd90840d81a5afe27a31bacc8b0",
+        "first_id": 100017,
+        "middle_id": 100027,
+        "last_id": 100037
+      },
+      {
+        "path": "articles-0100-part-04.json",
+        "count": 10,
+        "bytes": 24123,
+        "lines": 140,
+        "sha256": "9973895dc14092e13aaaedd1a785d5bc41ee8e73b7f8739577551f29cbb609db",
+        "first_id": 100038,
+        "middle_id": 100042,
+        "last_id": 100047
+      },
+      {
+        "path": "articles-0100-part-05.json",
+        "count": 15,
+        "bytes": 18197,
+        "lines": 205,
+        "sha256": "4552e94d159fb700a5641ef275f80c2b236dc600a17e2e02ba85805c6cc0ab85",
+        "first_id": 100048,
+        "middle_id": 100055,
+        "last_id": 100062
+      },
+      {
+        "path": "articles-0100-part-06.json",
+        "count": 10,
+        "bytes": 21763,
+        "lines": 140,
+        "sha256": "eb46079c330356336c7f5e6f47122516b2e25f75d1761a59f3184b1caedf57da",
+        "first_id": 100063,
+        "middle_id": 100067,
+        "last_id": 100072
+      },
+      {
+        "path": "articles-0100-part-07.json",
+        "count": 15,
+        "bytes": 20137,
+        "lines": 205,
+        "sha256": "2664c445699a68bf9b134a4d02d2f128886098ecb28b2b9886d98c805e66fcce",
+        "first_id": 100073,
+        "middle_id": 100080,
+        "last_id": 100087
+      },
+      {
+        "path": "articles-0100-part-08.json",
+        "count": 13,
+        "bytes": 17746,
+        "lines": 179,
+        "sha256": "eebe810e589c6b1d101e4fc8026505435f16e4480c4babc8e12b1a6ea9d81722",
+        "first_id": 100088,
+        "middle_id": 100094,
+        "last_id": 100100
+      }
+    ]
+  },
+  "description_length_test": {
+    "full": {
+      "path": "summary-length-full.json",
+      "count": 10,
+      "bytes": 63138,
+      "lines": 140,
+      "sha256": "33941690caaede1620ff5d14617cfd70bbd402a125473fbf39b0775ab7366baa",
+      "first_id": 100001,
+      "middle_id": 100028,
+      "last_id": 100061
+    },
+    "short": {
+      "path": "summary-length-short.json",
+      "count": 10,
+      "bytes": 10291,
+      "lines": 140,
+      "sha256": "eeb1c0d8a538428f52064879f62d9697bfd0b53be20d549aefff1e386e736554",
+      "first_id": 100001,
+      "middle_id": 100028,
+      "last_id": 100061
+    },
+    "same_article_ids": [
+      100001,
+      100008,
+      100011,
+      100014,
+      100028,
+      100032,
+      100042,
+      100044,
+      100047,
+      100061
+    ],
+    "full_median_characters": 1820.0,
+    "preview_max_characters": 180
+  }
+}
