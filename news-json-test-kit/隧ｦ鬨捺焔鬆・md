@@ -1,0 +1,33 @@
+# 雑談ガチャ：静的JSONの取得・キャッシュ・分割試験
+
+今回は架空記事だけ。前回通ったGitHub Pagesを使います。本番API・D1・収集処理・前回の5件テストは変更しません。ここに記載した新しいURLは、下のアップロードが反映されるまでは未公開です。
+
+## 1. 初回の手作業は1回
+
+1. ZIPを展開して `01-upload` を開く。
+2. ログイン済みのChromeで [zatsudan-gacha](https://github.com/Ema-Salvia/zatsudan-gacha) → **Add file → Upload files**。
+3. `news-json-test-20261206` **フォルダごと**ドラッグ。全ファイルが `news-json-test-20261206/` で始まり、3つの主要ファイルだけでなく `parts/` も含まれることを見て **Commit changes**。ルートの既存ファイルや前回のフォルダは変更しない。**02-replaceはまだアップしない**。
+4. 「置いたよ」で、どーちゃんが公開URLの反映とバイト一致を確認します。その後、下の試験文をちゃっぴーへ。アップロード画面でルート直下にファイルが並んだ場合は確定せず戻ってください。[GitHubのアップロード手順](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
+
+## 2. 件数テスト：ちゃっぴーに渡す文
+
+次の静的JSONを50→100→500→1,000→2,000件の順で取得して。1ファイルごとに「URLを開けたか」「JSON全体を解析できたか」「実測の `articles` 件数」「重複ID件数」「先頭・中央・末尾の記事IDとタイトル末尾の照合コード」を報告。中央は偶数なら前側（100件では50番目）。取得ツールが抜粋しか返さない場合、宣言された `count` を実測扱いしないで「全件判定不能」と明記して。生のダウンロードバイトを扱える場合だけ容量・SHA-256も計測して。検索結果で補完したり推測したりしないで。全件を会話に貼らず、結果だけ出して。JSONを読んだ後にのみ、別添の期待値やmanifestで比較して。
+
+- https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/articles-0050.json
+- https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/articles-0100.json
+- https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/articles-0500.json
+- https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/articles-1000.json
+- https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/articles-2000.json
+
+全件処理を確認できなかった最小件数を記録。50件でも失敗する場合は分割以前に取得経路を再確認します。一括2,000件が通るなら分割テストは省略可。2,000件が失敗し500件が通るなら、[manifest.json](https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/manifest.json) の `split_test.parts` から500件×4を取得し、同じ2,000 IDが重複・欠落なく揃うか確認。それより小さい件数しか通らない場合は通った件数を上限に再分割。本文に記載の `count` や3点一致だけでは全件一致の保証になりません。
+
+## 3. 更新反映テスト：ここだけ2回目の手作業
+
+1. ちゃっぴーに固定URL `https://ema-salvia.github.io/zatsudan-gacha/news-json-test-20261206/cache-test.json` を開いてもらい、`v1`、`generated_at_jst`、`CACHE-OLD-20261206` を記録。ここまで **v2は公開しない**。
+2. GitHubの `news-json-test-20261206` **フォルダ内**の **Add file → Upload files** で、`02-replace` の中の `cache-test.json` と `cache-immutable-v2.json` の2ファイルだけを追加・更新し **Commit changes**。入れ先がフォルダ直下か見てから確定する。これは試験用ファイルのみ。
+3. どーちゃんが固定URLの通常HTTP応答でv2を確認してから、ちゃっぴーの**同じチャット**でまず固定URLを再取得し、バージョン・生成日時・マーカーを再報告。次に `cache-test.json?v=v2`、最後に別ファイル名 `cache-immutable-v2.json` で同じ確認。前回回答を再掲するのでなく都度取得。固定URLだけ古い場合、新規チャットでも1回試し、会話内の再利用と取得経路側のキャッシュを区別する材料にする。
+4. HTTPでv1のままならまずデプロイの反映待ち。同じURLでv1→v2の差を確認できず、別ファイル名でのみv2を取れた場合は、運用ではバージョン付きの**別ファイル名**を採用。クエリ指定を無視するキャッシュもあるので `?v=v2` は試験扱い。取得時刻・観測できる場合は `Cache-Control`・`Age`・`ETag` を記録する。
+
+## 4. 分割の優先順
+
+**必要な期間を1ファイルで取る → 日付で絞る → なお大きい日だけ分割**。既定では日付別。カテゴリは特定ジャンルだけが必要なときだけの任意索引とし、毎日の全件取得をカテゴリ数ぶんに増やさない。700 KBのような固定値は事前に決め打ちせず、試験で欠落なく読めた**件数とバイト数**から余裕を持たせた上限を決める。大容量の元ファイルは保持し、分割した場合はmanifestで部分ファイルまで指定。小さい日なら1回、分割が必要な日だけ追加取得。週・月は日付範囲を先に確定し、必要な日だけ読む。複数の日を何度も読む利用が増えたら、後で週単位の集約を検討する。
