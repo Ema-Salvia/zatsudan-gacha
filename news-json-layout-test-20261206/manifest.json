@@ -1,0 +1,85 @@
+{
+  "test_fixture": true,
+  "count_per_file": 25,
+  "description_max_characters": 180,
+  "source_articles_preserved": true,
+  "expected_ids": [
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100006,
+    100007,
+    100008,
+    100009,
+    100010,
+    100011,
+    100012,
+    100013,
+    100014,
+    100015,
+    100016,
+    100017,
+    100018,
+    100019,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024,
+    100025
+  ],
+  "expected_first_middle_last": [
+    100001,
+    100013,
+    100025
+  ],
+  "sum_count_as_evidence": false,
+  "layouts": [
+    {
+      "name": "control",
+      "path": "news-json-light-test-20261206/light-0025-180.json",
+      "url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/light-0025-180.json",
+      "article_fields": 11,
+      "layout": "indented",
+      "actual_count": 25,
+      "bytes": 20038,
+      "lines": 335,
+      "sha256": "5aef9fc03f980b650e0a7f7768c0000992f1fac7e216859e66c96b3da6ba3322"
+    },
+    {
+      "name": "layout-11-one-row.json",
+      "path": "news-json-layout-test-20261206/layout-11-one-row.json",
+      "url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-layout-test-20261206/layout-11-one-row.json",
+      "article_fields": 11,
+      "layout": "one_article_per_line",
+      "actual_count": 25,
+      "bytes": 17713,
+      "lines": 35,
+      "sha256": "e7ae510597d80d1903f8010307506e0181a7362dfc11882c21249352114dbf30"
+    },
+    {
+      "name": "layout-06-indented.json",
+      "path": "news-json-layout-test-20261206/layout-06-indented.json",
+      "url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-layout-test-20261206/layout-06-indented.json",
+      "article_fields": 6,
+      "layout": "indented",
+      "actual_count": 25,
+      "bytes": 14799,
+      "lines": 210,
+      "sha256": "caaf9ec7ad5819467a5c97b5ca62c0cd40f8c118fb1c7c392ad1b0a3aef56e17"
+    },
+    {
+      "name": "layout-06-one-row.json",
+      "path": "news-json-layout-test-20261206/layout-06-one-row.json",
+      "url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-layout-test-20261206/layout-06-one-row.json",
+      "article_fields": 6,
+      "layout": "one_article_per_line",
+      "actual_count": 25,
+      "bytes": 13474,
+      "lines": 35,
+      "sha256": "274af8519452195aeab5347a61d69ca30671188136b0775a8587323231e13aa7"
+    }
+  ]
+}
