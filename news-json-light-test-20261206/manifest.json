@@ -1,0 +1,121 @@
+{
+  "test_fixture": true,
+  "generated_at_jst": "2026-12-06T11:01:29+09:00",
+  "default": 180,
+  "originals_modified": false,
+  "size_test": [
+    {
+      "path": "light-0025-180.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/light-0025-180.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/light-0025-180.json",
+      "count": 25,
+      "lines": 335,
+      "bytes": 20038,
+      "sha256": "5aef9fc03f980b650e0a7f7768c0000992f1fac7e216859e66c96b3da6ba3322",
+      "first_id": 100001,
+      "middle_id": 100013,
+      "last_id": 100025
+    },
+    {
+      "path": "light-0050-180.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/light-0050-180.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/light-0050-180.json",
+      "count": 50,
+      "lines": 660,
+      "bytes": 41567,
+      "sha256": "af16d2681aa6b5a33009df99a9257510a981c07166166aed7767b97c7ae62f22",
+      "first_id": 100001,
+      "middle_id": 100025,
+      "last_id": 100050
+    },
+    {
+      "path": "light-0100-180.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/light-0100-180.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/light-0100-180.json",
+      "count": 100,
+      "lines": 1310,
+      "bytes": 82025,
+      "sha256": "6b1a2b25d6a5e3fc8054a494bcf092a17431a4cfbc4810fbf6363905a6532caa",
+      "first_id": 100001,
+      "middle_id": 100050,
+      "last_id": 100100
+    },
+    {
+      "path": "light-0500-180.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/light-0500-180.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/light-0500-180.json",
+      "count": 500,
+      "lines": 6510,
+      "bytes": 402151,
+      "sha256": "b41cf9f2aa0150ddc852664c6ee49d188758f9e0d05acc95c3682fde93fdd9d5",
+      "first_id": 100001,
+      "middle_id": 100250,
+      "last_id": 100500
+    }
+  ],
+  "length_comparison": [
+    {
+      "path": "length-180-0025.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/length-180-0025.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/length-180-0025.json",
+      "count": 25,
+      "lines": 335,
+      "bytes": 25464,
+      "sha256": "8d84bb085b558ab79722faf49c7f9d713dd03a01f6fb7fe3254a9ef5bd13740e",
+      "first_id": 100001,
+      "middle_id": 100073,
+      "last_id": 100176
+    },
+    {
+      "path": "length-300-0025.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/length-300-0025.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/length-300-0025.json",
+      "count": 25,
+      "lines": 335,
+      "bytes": 34314,
+      "sha256": "1e0f2b6cb2e82591fdf2920b827d29e23458aa0c65fb6c6be4f7988b9166048e",
+      "first_id": 100001,
+      "middle_id": 100073,
+      "last_id": 100176
+    },
+    {
+      "path": "length-500-0025.json",
+      "url": "https://ema-salvia.github.io/zatsudan-gacha/news-json-light-test-20261206/length-500-0025.json",
+      "raw_url": "https://raw.githubusercontent.com/Ema-Salvia/zatsudan-gacha/main/news-json-light-test-20261206/length-500-0025.json",
+      "count": 25,
+      "lines": 335,
+      "bytes": 49088,
+      "sha256": "4a851671f612e64b3a8a0f73665f079cba81b568ddbc5caf3824473d66de44aa",
+      "first_id": 100001,
+      "middle_id": 100073,
+      "last_id": 100176
+    }
+  ],
+  "comparison_same_ids": [
+    100001,
+    100008,
+    100011,
+    100014,
+    100028,
+    100032,
+    100042,
+    100044,
+    100047,
+    100061,
+    100063,
+    100069,
+    100073,
+    100079,
+    100088,
+    100095,
+    100117,
+    100123,
+    100128,
+    100129,
+    100141,
+    100148,
+    100151,
+    100158,
+    100176
+  ]
+}
