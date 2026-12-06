@@ -1,0 +1,71 @@
+{
+  "test_fixture": true,
+  "count": 5,
+  "articles": [
+    {
+      "id": 9101,
+      "url": "https://example.org/news/9101?a=1&b=2",
+      "title": "架空の港で朝市を開催 「A & B <試験>」",
+      "description": "架空の比較用記事です。照合コード：GACHA-20261206-9101。内容は実際のニュースではありません。",
+      "source": "雑談ガチャ・架空の試験媒体",
+      "category": "沖縄ニュース",
+      "topic_type": "test",
+      "conversation_topic": null,
+      "published_at": "2026-12-06T00:00:00.000Z",
+      "collected_at": "2026-12-06T00:10:00.000Z",
+      "source_id": 9900
+    },
+    {
+      "id": 9102,
+      "url": "https://example.org/news/9102?a=1&b=2",
+      "title": "架空の図書館が本を展示",
+      "description": "架空の比較用記事です。照合コード：GACHA-20261206-9102。内容は実際のニュースではありません。",
+      "source": "雑談ガチャ・架空の試験媒体",
+      "category": "沖縄ニュース",
+      "topic_type": "test",
+      "conversation_topic": null,
+      "published_at": "2026-12-06T00:01:00.000Z",
+      "collected_at": "2026-12-06T00:10:00.000Z",
+      "source_id": 9900
+    },
+    {
+      "id": 9103,
+      "url": "https://example.org/news/9103?a=1&b=2",
+      "title": "架空の公園に案内板",
+      "description": "架空の比較用記事です。照合コード：GACHA-20261206-9103。内容は実際のニュースではありません。",
+      "source": "雑談ガチャ・架空の試験媒体",
+      "category": "沖縄ニュース",
+      "topic_type": "test",
+      "conversation_topic": null,
+      "published_at": "2026-12-06T00:02:00.000Z",
+      "collected_at": "2026-12-06T00:10:00.000Z",
+      "source_id": 9900
+    },
+    {
+      "id": 9104,
+      "url": "https://example.org/news/9104?a=1&b=2",
+      "title": "架空の楽団が公開練習",
+      "description": "架空の比較用記事です。照合コード：GACHA-20261206-9104。内容は実際のニュースではありません。",
+      "source": "雑談ガチャ・架空の試験媒体",
+      "category": "その他",
+      "topic_type": "test",
+      "conversation_topic": null,
+      "published_at": "2026-12-06T00:03:00.000Z",
+      "collected_at": "2026-12-06T00:10:00.000Z",
+      "source_id": 9900
+    },
+    {
+      "id": 9105,
+      "url": "https://example.org/news/9105?a=1&b=2",
+      "title": "架空の研究所で模型展示",
+      "description": "架空の比較用記事です。照合コード：GACHA-20261206-9105。内容は実際のニュースではありません。",
+      "source": "雑談ガチャ・架空の試験媒体",
+      "category": "その他",
+      "topic_type": "test",
+      "conversation_topic": null,
+      "published_at": null,
+      "collected_at": "2026-12-06T00:10:00.000Z",
+      "source_id": 9900
+    }
+  ]
+}
