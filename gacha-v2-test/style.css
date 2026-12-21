@@ -1,0 +1,193 @@
+
+:root {
+  --bg: #10131c;
+  --panel: #1c2230;
+  --text: #f5f6fa;
+  --muted: #aab3c5;
+  --accent: #ffd166;
+  --blue: #78a9ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, #283451 0%, transparent 55%),
+    var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  width: min(1100px, 94%);
+  margin: auto;
+  padding: 32px 0 48px;
+}
+
+header { text-align: center; margin-bottom: 28px; }
+
+h1 {
+  margin: 0;
+  font-size: clamp(30px, 6vw, 48px);
+  letter-spacing: .08em;
+}
+
+header p { color: var(--muted); margin-top: 10px; }
+
+.machine {
+  background: linear-gradient(145deg, #252d40, #171c28);
+  border: 2px solid #46516b;
+  border-radius: 24px;
+  padding: clamp(14px, 3vw, 28px);
+  box-shadow: 0 18px 55px #0007;
+}
+
+.reels {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.reel {
+  min-width: 0;
+  min-height: 165px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 14px 8px;
+  border-radius: 15px;
+  background: linear-gradient(#fff, #e9edf5);
+  color: #202638;
+  border: 2px solid #c8d0e0;
+  overflow-wrap: anywhere;
+  transition: border-color .2s, transform .2s;
+}
+
+.reel .number {
+  font-size: 12px;
+  color: #69758d;
+  margin-bottom: 12px;
+}
+
+.reel .value {
+  font-size: clamp(13px, 2vw, 18px);
+  font-weight: 750;
+  line-height: 1.55;
+}
+
+.reel:last-child {
+  background: linear-gradient(#fff8df, #ffe5a1);
+  border-color: var(--accent);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform .15s, opacity .15s;
+}
+
+button:hover { transform: translateY(-2px); }
+button:disabled { opacity: .5; cursor: wait; transform: none; }
+
+#spinButton {
+  background: linear-gradient(135deg, #ffe08a, #ffb938);
+  color: #28202a;
+  min-width: 200px;
+  box-shadow: 0 5px 0 #b77a1b;
+}
+
+#newsButton {
+  background: linear-gradient(135deg, #9bd4ff, #6598ff);
+  color: #17233c;
+  box-shadow: 0 5px 0 #365d9e;
+}
+
+#resetButton {
+  background: #343e53;
+  color: white;
+}
+
+.result {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid #46516b;
+  border-radius: 18px;
+  background: #171c28dd;
+}
+
+.result h2 { margin: 0 0 10px; font-size: 19px; }
+
+#resultTopic {
+  font-size: clamp(19px, 3vw, 26px);
+  font-weight: 750;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#resultPath {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#newsLink {
+  display: none;
+  margin-top: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#newsLink a {
+  color: var(--blue);
+}
+
+.notice {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+details {
+  margin-top: 26px;
+  padding: 16px;
+  background: #1c2230;
+  border-radius: 14px;
+  color: var(--muted);
+}
+
+details summary {
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 700;
+}
+
+details p { line-height: 1.8; }
+
+@media (max-width: 650px) {
+  main { padding-top: 22px; }
+  .reels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reel { min-height: 110px; }
+  .reel:last-child { grid-column: 1 / -1; }
+  .reel .value { font-size: 16px; }
+  #spinButton, #newsButton { width: 100%; }
+}
+
+.reels{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.reel:last-child{grid-column:1/-1;min-height:105px}.reel button{margin-top:12px;font-size:13px;padding:6px 12px;color:#202638;background:#dce5f5;border:1px solid #aab3c5;border-radius:8px;cursor:pointer}.reel.shake{animation:shake .12s infinite}@keyframes shake{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}.extras{margin-top:22px;padding:18px;background:#171c28;border-radius:14px}.extras h2{font-size:17px}.extras a, a{color:#9fc4ff}.extras li{margin:9px 0}.extras button{margin-left:8px}button{cursor:pointer}button:disabled{opacity:.5;cursor:wait}.history-card{padding:18px;margin:12px 0;background:#252d40;border-radius:12px}.history-card button{margin:8px}.muted{color:#aab3c5;font-size:13px}@media(prefers-reduced-motion:reduce){.reel.shake{animation:none}}
