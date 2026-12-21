@@ -193,3 +193,22 @@ details p { line-height: 1.8; }
 .reels{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.reel:last-child{grid-column:1/-1;min-height:105px}.reel button{margin-top:12px;font-size:13px;padding:6px 12px;color:#202638;background:#dce5f5;border:1px solid #aab3c5;border-radius:8px;cursor:pointer}.reel.shake{animation:shake .12s infinite}@keyframes shake{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}.extras{margin-top:22px;padding:18px;background:#171c28;border-radius:14px}.extras h2{font-size:17px}.extras a, a{color:#9fc4ff}.extras li{margin:9px 0}.extras button{margin-left:8px}button{cursor:pointer}button:disabled{opacity:.5;cursor:wait}.history-card{padding:18px;margin:12px 0;background:#252d40;border-radius:12px}.history-card button{margin:8px}.muted{color:#aab3c5;font-size:13px}@media(prefers-reduced-motion:reduce){.reel.shake{animation:none}}
 /* Ver.2.1: visible reels fill the available width. */
 .reels{grid-template-columns:repeat(4,minmax(0,1fr))}.reels.music-mode{grid-template-columns:repeat(5,minmax(0,1fr))}.reel{min-height:180px}.reel .number{font-size:16px}.reel .value{font-size:clamp(20px,2.3vw,28px);line-height:1.4}.reel[data-key="deep"] .value{font-size:clamp(20px,2vw,25px)}.reel[data-key="topic"] .value{font-size:clamp(24px,3vw,36px)}.reel button{font-size:15px}.extras{font-size:18px}.extras h2{font-size:20px}.extras a{font-size:18px}#spin{background:linear-gradient(135deg,#ffe08a,#ffb938);color:#28202a}#season{font-size:16px}@media(max-width:800px){.reels,.reels.music-mode{grid-template-columns:repeat(2,minmax(0,1fr))}.reel{min-height:145px}.reels.music-mode .reel[data-key="deep"]{grid-column:1/-1}}
+/* Ver.2.2: OBS-only layout; normal view and history remain unchanged. */
+.obs-link{display:inline-block;font-size:14px;margin-top:4px}
+.obs-mode body{height:100vh;min-height:0;overflow:hidden}
+.obs-mode main{width:100%;height:100vh;padding:1.5vh 2vw;display:flex;flex-direction:column;gap:1vh}
+.obs-mode header{display:flex;align-items:center;justify-content:space-between;margin:0;text-align:left;flex:none}
+.obs-mode h1{font-size:3.2vh;letter-spacing:.04em}.obs-mode #season{margin:0;font-size:2vh}.obs-mode .obs-link,.obs-mode #history{display:none}
+.obs-mode .machine{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto minmax(0,30%);gap:1.2vh;padding:1.2vh 1vw;border-radius:1.5vh;box-shadow:none}
+.obs-mode .reels,.obs-mode .reels.music-mode{display:grid;grid-template-columns:minmax(0,67fr) minmax(0,30fr);grid-template-rows:repeat(4,minmax(0,1fr));gap:.7vh 1vw;min-height:0}
+.obs-mode .reels.music-mode{grid-template-rows:repeat(5,minmax(0,1fr))}
+.obs-mode .reel{grid-column:2;min-height:0;min-width:0;padding:.6vh .65vw;border-radius:1vh;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);gap:.2vh .4vw;text-align:left;align-items:center;justify-content:stretch}
+.obs-mode .reel .number{margin:0;font-size:1.55vh;grid-column:1/-1}.obs-mode .reel .value{font-size:2.65vh;line-height:1.15;overflow-wrap:anywhere}.obs-mode .reel[data-key="deep"] .value{font-size:2.45vh}
+.obs-mode .reel button{margin:0;padding:.5vh .5vw;font-size:1.35vh;white-space:nowrap}
+.obs-mode .reel[data-key="topic"]{grid-column:1;grid-row:1/-1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2vh;padding:2vh 2vw;min-height:0}
+.obs-mode .reel[data-key="topic"] .number{font-size:2.4vh}.obs-mode .reel[data-key="topic"] .value{font-size:clamp(20px,5.5vh,65px);line-height:1.35}.obs-mode .reel[data-key="topic"] button{font-size:1.65vh}
+.obs-mode .controls{margin:0;gap:1vw}.obs-mode .controls button{font-size:1.8vh;padding:.65vh 1.5vw}
+.obs-mode .extras{margin:0;padding:0;background:none;display:grid;grid-template-columns:minmax(0,67fr) minmax(0,30fr);gap:1vw;min-height:0;font-size:1.9vh}
+.obs-mode .extras[hidden]{display:none}.obs-mode .extras>div{background:#202b3e;border:1px solid #43516a;border-radius:1vh;padding:.8vh .8vw;min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.obs-mode .extras h2{font-size:2vh;margin:0 0 .5vh;display:flex;align-items:center;gap:.5vw;flex-wrap:wrap}.obs-mode .extras button{font-size:1.35vh;padding:.4vh .5vw;margin:0}.obs-mode .extras a{font-size:inherit;overflow-wrap:anywhere}
+.obs-mode #news,.obs-mode #search{flex:1;min-height:0;overflow:auto;line-height:1.3;margin:0;scrollbar-width:thin}.obs-mode #news p{margin:.35vh 0 .6vh}.obs-mode #search{padding-left:1.3em}.obs-mode #search li{margin:.35vh 0}
